@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+<body>
+     <h2>Simple Registration Form</h2>
+    <form>
+       <form action="/submit_form" method="post">
+        <label for="FirstName">First Name</label>
+        <input type="text" name="FirstName" placeholder=" Your First Name" required><br><br>
+        <label for="LatName">Last Name</label>
+        <input type="text" name="LastName" placeholder=" Your Last Name" required><br><br>
+        <label for="email">Your Email</label>
+        <input type="email" name="email" placeholder="Email" required><br><br>
+        <label for="password">your password</label>
+        <input type="password" name="password" placeholder="Enter your password" required><br><br>
+        <label for="Gender">Gender</label><br><br>
+        <input type="radio" name="Gender" value="Male" required>
+        <label for="male">Male</label>
+        <label for="Gender"></label><br><br>
+        <input type="radio" name="Gender" value="Female" required>
+        <label for="female">Female</label><br><br>
+        <label for="country">Country</label><br><br>
+        <select name="country" id="country" required>
+            <option value="">Select country</option>
+            <option value="angola">angola</option>
+            <option value="tanzania">tanzania</option>
+             <option value="south africa">south africa</option>
+            <option value="maldives">maldives</option><br><br>
+        </select><br><br>
+        <label for="bio">Short bio</label><br><br>
+        <textarea name="bio" rows="9" cols="20" placeholder="Write Here"></textarea><br><br>
+        <input type="submit" value="Submit"><br><br>
+    </form>
+</body>
+</html>

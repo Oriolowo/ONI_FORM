@@ -1,0 +1,18 @@
+OLADELE VICTORIA OLUWAFUNMILAYO.
+HND24-01-04-0018
+Assignment 1: Understanding the Web
+1. What is the World Wide Web?
+The World Wide Web (WWW) is a collection ofwebsites and web pages that can be
+accessed through the internet. It is a system ofinformation linked together using
+hyperlinks and viewed with a web browser.
+2. Explain in your own words how a website works.
+When you type a website address into a browser, your computer sends a request to a
+server where the website is stored. The server sends back the necessary files (like HTML,CSS, and images), and your browser displays them so you can see and interact with the
+website.
+3. What is the difference between the frontend and backend of a website?
+Frontend: what users see and interact with in their browser. It uses HTML, CSS, and JavaScript (and frameworks like React or Vue) to handle layout, design, and user interactions
+Backend: is behind-the-scenes part...... it runs on a server and handles data, logic, and communication with databases. It’s built with languages like Python, Node.js, or Java and frameworks like Django or Express.
+4. List 3 tools every web developer needs and explain their use:
+    1.Code Editor (e.g., Visual Studio Code): Used to write and edit code efficiently and also Offers features like syntax highlighting, auto-completion, and extensions for debugging or version control.
+   2.Version Control System (e.g., Git + GitHub): Tracks changes to code over time, making it easy to collaborate, revert mistakes, and manage project versions.
+   3.Web Browser Developer Tools (e.g., Chrome DevTools):Lets developers inspect and debug HTML, CSS, and JavaScript directly in the browser and also Useful for testing performance, fixing layout issues, and monitoring network requests.
